@@ -109,7 +109,7 @@ If the component is an arrangement or a container that you can add more componen
     },
     "components": [
         {
-            "id": "myimage_{count}",
+            "id": "mybutton_{count}",
             "type": "Button",
             "properties": {
                 "Text": "Hello World!"
@@ -118,3 +118,10 @@ If the component is an arrangement or a container that you can add more componen
     ]
 }
 ```
+
+### 4 ― Use the Template
+After writing your template, copy all file content, get the `Schema` block from the extension, add a text block to the `template` parameter, then paste the template content in the text block.
+
+If your template requires parameters with `keys`, fill the values with a list block.
+
+That's it!
