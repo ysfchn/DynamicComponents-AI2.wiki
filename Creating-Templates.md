@@ -4,11 +4,11 @@ This wiki guides you to create your own templates to use with Schema block.
 ## 1 ― Getting things ready
 
 Firstly, you will need these to start:
-* **A text editor**
+* **A text editor**<br>
    You can use any text editor that you want, even Notepad, however, I recommend a text editor that has auto-complete and scans for the errors, so you can be more comfortable while writing the template.
     I always use Visual Studio Code and I recommend that to you too.
 
-* **JSON knowledge**
+* **JSON knowledge**<br>
    As templates are just a JSON file, and you will write a JSON file, you need to know about JSON, otherwise, how will you create a template, right? :grin:
 
 ## 2 ― Learn the basics
@@ -69,7 +69,7 @@ So, now when you type `{picture}` in anywhere in your template;
 
 ![](https://res.cloudinary.com/yusufcihan/image/upload/v1592955931/Ek_A%C3%A7%C4%B1klama_2020-06-24_024519.png)
 
-It will be replaced with the **first item** of the `parameters` list. Because `"picture"` is the **first item** of the `keys` in the metadata.
+It will be replaced with the **first item** of the `parameters` list. (In this case `myassset.png`) Because `"picture"` is the **first item** of the `keys` in the metadata.
 
 ![](https://res.cloudinary.com/yusufcihan/image/upload/v1592956153/Ek_A%C3%A7%C4%B1klama_2020-06-24_024855.png)
 
@@ -79,7 +79,9 @@ Your template doesn't need to have template parameters always, but if you have v
 
 Now you learned the basics, so it is time to add some components and properties!
 
-To add components go to the `components` key, and create a JSON object inside in it. Copy this object and paste between the square brackets of the `components` key.
+To add components go to the `components` key, and create a JSON object inside in it. You can copy this object and paste between the square brackets of the `components` key.
+
+#### A component object
 
 ```json
 {
@@ -94,9 +96,17 @@ To add components go to the `components` key, and create a JSON object inside in
 }
 ```
 
+### 3.1 ― Edit the Component
 Every component object **must** contain both an `id` and `type` key. It is recommended to add a template parameter next to the ID, so you can add an auto-increment for ID with blocks. And you won't get duplicate ID errors by executing the template again and again. 
 
 You can also define component properties in the `properties` key but it is optional. 
+
+| Key | Type | Required | Example | Description |
+|------|------|:--------:|:-------:|-------------|
+|`id`|`string`|✅|`mycomponent_{count}`|ID of the component that will be created.|
+|`type`|`string`|✅|`Button`|Type of the component. You can create builder specific components like `CardView` too, but your template will only work on the specific builders.|
+|`properties`|`object`||`{ "Text": "Hello World!" }`|Properties that will be set after creating the component. Keys present the property names, and values present the property values.|
+|`components`|`object[]`|||Used to specify the components that will be added inside the root component. **Only available if the component is an arrangement.**|
 
 If the component is an arrangement or a container that you can add more components inside, you can define another `components` key and add more components inside.
 
