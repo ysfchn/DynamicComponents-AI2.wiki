@@ -47,7 +47,7 @@ Metadata currently can have these values, of course, you can add other keys (tha
 ### 2.2 ― Set Template Parameters (optional)
 You can add parameters to `keys` in your metadata that will be replaced with the values that you will set in the block.
 
-For example, let's add `1` and `2` to the `keys` key in the metadata.
+For example, let's add `picture` and `text` to the `keys` key in the metadata.
 
 ```json
 {
