@@ -1,5 +1,5 @@
 # Creating Templates
-This wiki guides you to create your own templates to use with Schema block.
+This wiki guides you to create your own templates to use with the Schema block.
 
 ## 1 ― Getting things ready
 
