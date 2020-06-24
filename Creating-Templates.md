@@ -75,7 +75,7 @@ It will be replaced with the **first item** of the `parameters` list. Because `"
 
 Your template doesn't need to have template parameters always, but if you have values in the template that needs to set with blocks, then you can use this feature.
 
-### 3 ― Add Components
+## 3 ― Add Components
 
 Now you learned the basics, so it is time to add some components and properties!
 
@@ -119,7 +119,7 @@ If the component is an arrangement or a container that you can add more componen
 }
 ```
 
-### 4 ― Use the Template
+## 4 ― Use the Template
 After writing your template, copy all file content, get the `Schema` block from the extension, add a text block to the `template` parameter, then paste the template content in the text block.
 
 If your template requires parameters with `keys`, fill the values with a list block.
