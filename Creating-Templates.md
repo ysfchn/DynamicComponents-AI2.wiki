@@ -99,23 +99,6 @@ To add components go to the `components` key, and create a JSON object inside in
 ### 3.1 ― Edit the Component
 Every component object **must** contain both an `id` and `type` key. It is recommended to add a template parameter next to the ID, so you can add an auto-increment for ID with blocks. And you won't get duplicate ID errors by executing the template again and again. 
 
-```json
-{
-    "name": "My Template",
-    "metadata-version": 1,
-    "author": "(your name)",
-    "platforms": [
-        "App Inventor"
-    ],
-    "keys": [
-        "count"
-    ],
-    "components": []
-}
-````
-
-![](https://res.cloudinary.com/yusufcihan/image/upload/v1593091307/Ek_A%C3%A7%C4%B1klama_2020-06-25_162031.png)
-
 You can also define component properties in the `properties` key but it is optional. 
 
 | Key | Type | Required | Example | Description |
@@ -145,6 +128,33 @@ If the component is an arrangement or a container that you can add more componen
     ]
 }
 ```
+
+### 3.2 ― Add auto increment for ID
+
+To do that, add a key to the `keys` section. You can use any name for it, like `count`.
+
+```json
+{
+    "name": "My Template",
+    "metadata-version": 1,
+    "author": "(your name)",
+    "platforms": [
+        "App Inventor"
+    ],
+    "keys": [
+        "count"
+    ],
+    ...
+}
+````
+
+Then build an auto-increment logic in your blocks. 
+
+![](https://res.cloudinary.com/yusufcihan/image/upload/v1593091307/Ek_A%C3%A7%C4%B1klama_2020-06-25_162031.png)
+
+So when you use `{count}` in your template, it will replace it to the variable's current value.
+
+For example: `"id": "mybutton_{count}"` will be replaced to `"id": "mybutton_0"` and so on.
 
 ## 4 ― Use the Template
 After writing your template, copy all file content, get the `Schema` block from the extension, add a text block to the `template` parameter, then paste the template content in the text block.
