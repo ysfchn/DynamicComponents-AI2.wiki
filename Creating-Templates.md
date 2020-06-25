@@ -99,6 +99,8 @@ To add components go to the `components` key, and create a JSON object inside in
 ### 3.1 ― Edit the Component
 Every component object **must** contain both an `id` and `type` key. It is recommended to add a template parameter next to the ID, so you can add an auto-increment for ID with blocks. And you won't get duplicate ID errors by executing the template again and again. 
 
+![](https://res.cloudinary.com/yusufcihan/image/upload/v1593091307/Ek_A%C3%A7%C4%B1klama_2020-06-25_162031.png)
+
 You can also define component properties in the `properties` key but it is optional. 
 
 | Key | Type | Required | Example | Description |
