@@ -97,7 +97,10 @@ To add components go to the `components` key, and create a JSON object inside in
 ```
 
 ### 3.1 ― Edit the Component
-Every component object **must** contain both an `id` and `type` key. It is recommended to add a template parameter next to the ID, so you can add an auto-increment for ID with blocks. And you won't get duplicate ID errors by executing the template again and again. 
+Every component object **must** contain both an `id` and `type` key. 
+
+> It is recommended to add a template parameter next to the ID, so you can add an auto-increment for ID with blocks. And you won't get duplicate ID errors by executing the template again and again. 
+<br>**Check section 3.2 for adding an auto-increment for your template.**
 
 You can also define component properties in the `properties` key but it is optional. 
 
@@ -134,18 +137,9 @@ If the component is an arrangement or a container that you can add more componen
 To do that, add a key to the `keys` section. You can use any name for it, like `count`.
 
 ```json
-{
-    "name": "My Template",
-    "metadata-version": 1,
-    "author": "(your name)",
-    "platforms": [
-        "App Inventor"
-    ],
-    "keys": [
-        "count"
-    ],
-    ...
-}
+"keys": [
+    "count"
+]
 ````
 
 Then build an auto-increment logic in your blocks. 
