@@ -134,7 +134,7 @@ If the component is an arrangement or a container that you can add more componen
 
 ### 3.2 ― Add auto increment for ID
 
-To do that, add a key to the `keys` section. You can use any name for it, like `count`.
+To do that, add a key to the `keys` section in your metadata. You can use any name for it, like `count`.
 
 ```json
 "keys": [
@@ -146,7 +146,7 @@ Then build an auto-increment logic in your blocks.
 
 ![](https://res.cloudinary.com/yusufcihan/image/upload/v1593091307/Ek_A%C3%A7%C4%B1klama_2020-06-25_162031.png)
 
-So when you use `{count}` in your template, it will replace it to the variable's current value.
+So when you use `{count}` in your template (or if you gave another name for key), it will replace it to the variable's current value.
 
 For example: `"id": "mybutton_{count}"` will be replaced to `"id": "mybutton_0"` and so on.
 
