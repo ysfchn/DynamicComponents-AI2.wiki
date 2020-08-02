@@ -1,7 +1,13 @@
 # Creating Templates
-This wiki guides you to create your own templates to use with the Schema block.
+You can create your own JSON templates to use with the Schema block, so you can decrease your Create blocks in one block.
 
-## 1 ― Getting things ready
+> **⚡ Generate from AIA**<br>
+> To be announced publicly after new version. Don't want to wait? Head over to the [Template Creator.](https://github.com/ysfchn/DynamicComponents-AI2/tree/beta/TemplateCreator)
+
+<details>
+  <summary><b>I will write the template manually.</b><br>This method is not recommended as since you can generate it automatically, you will just spend time.</summary>
+
+### 1 ― Getting things ready
 
 Firstly, you will need these to start:
 * **A text editor**<br>
@@ -11,7 +17,7 @@ Firstly, you will need these to start:
 * **JSON knowledge**<br>
    As templates are just a JSON file, and you will write a JSON file, you need to know about JSON, otherwise, how will you create a template, right? :grin:
 
-## 2 ― Learn the basics
+### 2 ― Learn the basics
 
 Just create an empty JSON file on your computer. (add the ".json" extension to it after selecting the New File option). 
 
@@ -75,7 +81,7 @@ It will be replaced with the **first item** of the `parameters` list. (In this c
 
 Your template doesn't need to have template parameters always, but if you have values in the template that needs to set with blocks, then you can use this feature.
 
-## 3 ― Add Components
+### 3 ― Add Components
 
 Now you learned the basics, so it is time to add some components and properties!
 
@@ -150,9 +156,11 @@ So when you use `{count}` in your template (or if you gave another name for key)
 
 For example: `"id": "mybutton_{count}"` will be replaced to `"id": "mybutton_0"` and so on.
 
-## 4 ― Use the Template
+### 4 ― Use the Template
 After writing your template, copy all file content, get the `Schema` block from the extension, add a text block to the `template` parameter, then paste the template content in the text block.
 
 If your template requires parameters with `keys`, fill the values with a list block.
 
 That's it!
+
+</details>
