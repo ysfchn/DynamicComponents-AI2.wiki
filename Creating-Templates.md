@@ -5,5 +5,5 @@ There are some methods to create templates for Dynamic Components extension. Sta
 
 | <img src="https://yusufcihan.com/static/build.png" height="45" width="45"><br>Use TemplateCreator<br>| <img src="https://yusufcihan.com/static/create.png" height="45" width="45"><br>Manual |
 |:-----------------:|:-----------------------:|
-| _Command line application_<br>Allows you to convert your existing AIAs to Schemas instantly with a Python script.<br> | _Write template yourself **(not recommended)**_<br>You can look at the documentation about writing a new template. You will need a text editor and JSON knowledge! |
+| _Command line application_<br>Allows you to convert your existing AIAs to Schemas instantly with a Python script.<br> | _Write template yourself **(not recommended)**_<br>You can look at the documentation about writing a new template. <br>You will need a text editor and JSON knowledge! |
 | **[Continue with this method](https://github.com/ysfchn/DynamicComponents-AI2/tree/beta/TemplateCreator)** | **[Continue with this method](https://github.com/ysfchn/DynamicComponents-AI2/wiki/Creating-Templates---Manually)** |
