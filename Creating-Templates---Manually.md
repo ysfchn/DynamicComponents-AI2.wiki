@@ -36,7 +36,7 @@ Metadata currently can have these values, of course, you can add other keys (tha
 
 | Key | Type | Required | Example | Description |
 |------|------|:--------:|:-------:|-------------|
-|`name`|`string`||`My Template`|Your template name.|
+|`name`|`string`|✅|`My Template`|Your template name.|
 |`metadata-version`|`int`|✅|`1`|Specifies the template version that extension will use when parsing.<br>Keep it always **1**.|
 |`author`|`string`||`Yusuf Cihan`|Name of the template author. So people can know who created the template when opening the file. |
 |`platforms`|`string[]`||`["Kodular", "App Inventor"]`|As builders have different components, it can be useful to add an indicator about which platforms that supports this template.|
