@@ -2,6 +2,8 @@ Templates (also known as "schemas") are reusable JSON-strings that can be used t
 
 ## 1. Use [Schema Generator](https://ysfchn.com/tools/dcai2_schema/)
 
+It is currently the only recommended way to generate templates. You will just need to create your design in your App Inventor / Kodular, then grab the project file and finally, import to the generator.
+
 ![Screenshot 2023-07-06 at 01-01-05 DynamicComponents Schema Generator for AI2](https://github.com/ysfchn/DynamicComponents-AI2/assets/54748183/228a5bda-66b1-4aea-9f41-53417bdfde54)
 
 ## 2. Write on your own
