@@ -1,9 +1,9 @@
-# Creating Templates
-You can create your own JSON templates to use with the Schema block, so you can decrease your Create blocks in one block.
+Templates (also known as "schemas") are reusable JSON-strings that can be used to create a bunch of the components with only few blocks. They are usually generated from existing screens of the project files (AIA files), but you can also write templates on your own.
 
-There are some methods to create templates for Dynamic Components extension. Stay tuned for more methods! Meanwhile, select one of the methods below to get started! 
+## 1. Use [Schema Generator](https://ysfchn.com/tools/dcai2_schema/)
 
-| Use TemplateCreator<br>| Manual |
-|:-----------------:|:-----------------------:|
-| _GUI application_<br>Allows you to convert your existing AIAs to Schemas instantly with a wizard. Requires Python.<br> | _Write template yourself **(not recommended)**_<br>You can look at the documentation about writing a new template. <br>You will need a text editor and JSON knowledge! |
-| **[Continue with this method](https://github.com/ysfchn/DynamicComponents-AI2/tree/beta/TemplateCreator)** | **[Continue with this method](https://github.com/ysfchn/DynamicComponents-AI2/wiki/Creating-Templates---Manually)** |
+![Screenshot 2023-07-06 at 01-01-05 DynamicComponents Schema Generator for AI2](https://github.com/ysfchn/DynamicComponents-AI2/assets/54748183/228a5bda-66b1-4aea-9f41-53417bdfde54)
+
+## 2. Write on your own
+
+It is not a preferred method as it doesn't worth considering the time spent. But if you are still interested, see [Creating Templates Manually](https://github.com/ysfchn/DynamicComponents-AI2/wiki/Creating-Templates---Manually) for more information.
